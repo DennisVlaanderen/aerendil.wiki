@@ -43,7 +43,7 @@ fault-tolerant server cluster so that control plane is never a weak link.
 
 ## Learn more
 
-- [Project premise](Project-Premise): the design intent behind Aerendil's
+- [Premise](Premise): the design intent behind Aerendil's
   distributed architecture
 - [FQDP protocol](FQDP-Protocol): the wire protocol applications use to
   query and subscribe to flags
