@@ -2,7 +2,7 @@
 
 Aerendil is a distributed feature flag management project built with Distributed Data principles in mind. It is designed to support high-availability, real-time feature control for applications and microservices through a combination of a distributed server fleet, web APIs, and application-side flag registries.
 
-## Core Premise
+# Core Premise
 
 Aerendil enables a central feature flag control plane that applications can query and subscribe to. The main idea is:
 
@@ -13,7 +13,7 @@ Aerendil enables a central feature flag control plane that applications can quer
 
 This approach puts the operational complexity in the central system while letting each application retain a fast, local cache of feature state and react quickly to issues such as high error rates.
 
-## Distributed Server Architecture
+# Distributed Server Architecture
 
 The server side is built for high availability and redundancy. Key characteristics include:
 
@@ -24,7 +24,7 @@ The server side is built for high availability and redundancy. Key characteristi
 
 A distributed architecture allows Aerendil to scale horizontally and stay available even when individual nodes fail or are restarted.
 
-## Web API and Webapp
+# Web API and Webapp
 
 Aerendil exposes a web API that enables feature flag operations such as:
 
@@ -35,7 +35,7 @@ Aerendil exposes a web API that enables feature flag operations such as:
 
 A webapp sits on top of these APIs to provide operators with a user-friendly interface for managing flags and viewing system state.
 
-## Application Context and Local Registry
+# Application Context and Local Registry
 
 Applications that use Aerendil keep their own local registry of feature flags. This registry is populated during an initial request to the server and then maintained locally for fast access.
 
@@ -48,7 +48,7 @@ The application context includes:
 
 This makes applications resilient and performant, because most flag checks can be served from the local cache instead of a remote request.
 
-## Near-Real-Time Updates
+# Near-Real-Time Updates
 
 To avoid stale state, Aerendil supports near-real-time updates after an application has cached a flag set.
 
@@ -58,7 +58,7 @@ To avoid stale state, Aerendil supports near-real-time updates after an applicat
 
 This keeps application behavior aligned with the central feature configuration without requiring every flag check to hit the server.
 
-## Data Architecture Considerations
+# Data Architecture Considerations
 
 A strong data architecture is important for distributed reliability:
 
